@@ -1,0 +1,87 @@
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Unreal Engine - Archivos generados
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Plugins - Archivos temporales
+**/Intermediate/
+**/DerivedDataCache/
+
+# Archivos de compilacion y depuracion
+*.pdb
+*.obj
+*.o
+*.pch
+*.ilk
+*.idb
+*.ipch
+*.tlog
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.log
+*.cache
+*.old
+*.swp
+*.swo
+*~
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Archivos de sistema Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Archivos de sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Archivos de sistema Linux
+.directory
+.Trash-*
+
+# Archivos de pruebas y cobertura
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Archivos generados de empaquetado
+/StagedBuilds/
+/PackagedBuilds/
+
+# Archivos de instalacion y distribucion
+*.msi
+*.msix
